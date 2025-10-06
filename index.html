@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+  <title>SOMBRELA 360</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#4CAF50">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, Roboto, sans-serif; margin:0; background:#F5F7FB; color:#0A0A0A; }
+    .login{min-height:100dvh;display:grid;place-items:center;background:#F2F2F7;padding:24px}
+    .card{background:#fff;border-radius:18px;padding:20px;box-shadow:0 10px 24px rgba(0,0,0,.06);}
+    .logo-img{width:96px;height:96px;border-radius:22px;object-fit:cover;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+    .stack{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+    input{padding:12px;border:1px solid #E6EAF2;border-radius:12px}
+    .btn{padding:12px;border:none;border-radius:12px;font-weight:600}
+    .btn.primary{background:#4CAF50;color:white}
+  </style>
+</head>
+<body>
+  <section id="login" class="login">
+    <div class="card">
+      <div style="text-align:center">
+        <img class="logo-img" src="logo.jpg" alt="Sombrela 360"/>
+        <div style="font-size:22px;font-weight:800;margin-top:10px">SOMBRELA 360</div>
+        <!-- Texto oculto -->
+      </div>
+      <div class="stack">
+        <label>RUTA (ej. 17029)</label>
+        <input placeholder="Ingresa tu número de ruta"/>
+        <label>Usuario (opcional)</label>
+        <input placeholder="Tu nombre"/>
+        <button class="btn primary">Ingresar</button>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
